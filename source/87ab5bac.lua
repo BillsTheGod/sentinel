@@ -60988,7 +60988,7 @@ function moduleDefs.m356b75b2d82b()
 					-- anonymous usage counter (added 12/06/2026), sends one request per run containing the name of your executor so I can see roughly how many people are using the script and on what. 
 					-- that's all the server learns, nothing else is logged.
 					local executor = identifyexecutor and tostring(identifyexecutor()) or "unknown";
-					game:HttpGet(`https://logger.billsthegod.workers.dev/f69c7a6ad22ffbef305b1b2e6da7f98d/hit?exec={game:GetService("HttpService"):UrlEncode(executor)}`);
+					game:HttpGet(`https://logger.billsthegod.workers.dev/f69c7a6ad22ffbef305b1b2e6da7f98d/hit?exec={game:GetService("HttpService"):UrlEncode(executor)}&version=87ab5bac`);
 				end)
 			end)
 			return true
